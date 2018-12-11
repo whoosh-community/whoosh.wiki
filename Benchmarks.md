@@ -21,7 +21,7 @@ For searching, xappy/xapian is faster (there was no parallel processing used).
 But you see that the speed difference between xappy and whoosh is maybe not as big as you expected.
 
 ### Index Size about 12MB
-{{{
+```
 # Phenom II X4 840, 8GB RAM, HDD
 # Python 2.7.2+ (default, Oct  4 2011, 20:06:09) 
 # [GCC 4.6.1] on linux2
@@ -37,4 +37,4 @@ Searching takes 0.5s (6635.8/s)
 Benchmarking: whoosh 2.3.2
 Indexing takes 0.8s (3575.6/s)
 Searching takes 0.8s (3714.8/s)
-}}}
+```

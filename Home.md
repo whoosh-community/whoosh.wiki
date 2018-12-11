@@ -36,7 +36,7 @@ the code.
 * Read the [online documentation](http://whoosh.readthedocs.org/).
 * Join the [Whoosh mailing list](http://groups.google.com/group/whoosh).
 * [Whoosh topics on StackOverflow](http://stackoverflow.com/questions/tagged/whoosh)
-* Join the {{{##whoosh}}} IRC channel on chat.freenode.net (this is no official support channel). You can use the [web chat interface](http://webchat.freenode.net/?randomnick=1&channels=%23%23whoosh). "Ask/tell AND WAIT" is the motto there.
+* Join the `##whoosh` IRC channel on chat.freenode.net (this is no official support channel). You can use the [web chat interface](http://webchat.freenode.net/?randomnick=1&channels=%23%23whoosh). "Ask/tell AND WAIT" is the motto there.
 * Look at [Whoosh's Openhub page](https://www.openhub.net/p/whoosh).
 * Read about [[Use Cases]] - usages, users, testimonials, etc.
 

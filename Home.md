@@ -33,15 +33,15 @@ the code.
 
 ## Learning more
 
-* Read the [[http://whoosh.readthedocs.org/|online documentation]].
-* Join the [[http://groups.google.com/group/whoosh|Whoosh mailing list]].
-* [[http://stackoverflow.com/questions/tagged/whoosh|Whoosh topics on StackOverflow]]
-* Join the {{{##whoosh}}} IRC channel on chat.freenode.net (this is no official support channel). You can use the [[http://webchat.freenode.net/?randomnick=1&channels=%23%23whoosh|web chat interface]]. "Ask/tell AND WAIT" is the motto there.
-* Look at [[https://www.openhub.net/p/whoosh|Whoosh's Openhub page]].
+* Read the [online documentation](http://whoosh.readthedocs.org/).
+* Join the [Whoosh mailing list](http://groups.google.com/group/whoosh).
+* [Whoosh topics on StackOverflow](http://stackoverflow.com/questions/tagged/whoosh)
+* Join the {{{##whoosh}}} IRC channel on chat.freenode.net (this is no official support channel). You can use the [web chat interface](http://webchat.freenode.net/?randomnick=1&channels=%23%23whoosh). "Ask/tell AND WAIT" is the motto there.
+* Look at [Whoosh's Openhub page](https://www.openhub.net/p/whoosh).
 * Read about [[Use Cases]] - usages, users, testimonials, etc.
 
 ## License
-Starting from version 1.8, the software is licensed under the terms of the simplified ("two-clause") BSD License. See [[http://bitbucket.org/mchaput/whoosh/src/tip/LICENSE.txt|LICENSE.txt]] for details.
+Starting from version 1.8, the software is licensed under the terms of the simplified ("two-clause") BSD License. See [LICENSE.txt](https://github.com/whoosh-community/whoosh/blob/master/LICENSE.txt) for details.
 
 Previously, the software was licensed under the terms of the Apache License version 2.
 
@@ -49,18 +49,18 @@ Previously, the software was licensed under the terms of the Apache License vers
 
 Whoosh is compatible with **Python 2.5 and higher**. As of Whoosh 2.0 it is **compatible with Python 3**. If you find a problem with the Python 3 compatibility, please file a bug.
 
-If you have ``setuptools`` or ``pip`` installed, you can use ``easy_install``
-or ``pip`` to download and install Whoosh automatically:
+If you have `setuptools` or `pip` installed, you can use `easy_install`
+or `pip` to download and install Whoosh automatically:
 
-{{{
+```
 $ easy_install Whoosh
-}}}
+```
 
 or
 
-{{{
+```
 $ pip install Whoosh
-}}}
+```
 
 ## Getting the source
 
@@ -68,9 +68,9 @@ Download source releases from PyPI at http://pypi.python.org/pypi/Whoosh/
 
 You can check out the latest version of the source code using Mercurial:
 
-{{{
-hg clone http://bitbucket.org/mchaput/whoosh
-}}}
+```
+git clone https://github.com/whoosh-community/whoosh
+```
 
 ## Other topics
 
